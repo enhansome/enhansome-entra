@@ -73,7 +73,7 @@
                 "open_issues": 267,
                 "owner": "kgretzky",
                 "repo": "evilginx2",
-                "stars": 15998,
+                "stars": 16007,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -115,7 +115,7 @@
                 "open_issues": 298,
                 "owner": "nccgroup",
                 "repo": "ScoutSuite",
-                "stars": 7888,
+                "stars": 7890,
                 "topics": [
                   "auditing",
                   "aws",
@@ -143,7 +143,7 @@
                 "open_issues": 62,
                 "owner": "netwrix",
                 "repo": "pingcastle",
-                "stars": 3011,
+                "stars": 3012,
                 "topics": [
                   "active-directory",
                   "ciso",
@@ -177,7 +177,7 @@
                 "open_issues": 248,
                 "owner": "cisagov",
                 "repo": "ScubaGear",
-                "stars": 2815,
+                "stars": 2816,
                 "topics": [
                   "assessment-tool",
                   "cisa",
@@ -212,7 +212,7 @@
                 "open_issues": 15,
                 "owner": "dirkjanm",
                 "repo": "ROADtools",
-                "stars": 2780,
+                "stars": 2781,
                 "topics": [
                   "azure-active-directory",
                   "azuread",
@@ -238,7 +238,7 @@
                 "open_issues": 54,
                 "owner": "Microsoft365DSC",
                 "repo": "Microsoft365DSC",
-                "stars": 2477,
+                "stars": 2478,
                 "topics": [
                   "azuread",
                   "configuration-as-code",
@@ -341,7 +341,7 @@
                 "open_issues": 4,
                 "owner": "dafthack",
                 "repo": "GraphRunner",
-                "stars": 1359,
+                "stars": 1360,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -385,11 +385,11 @@
                 "id": 719483049,
                 "language": "PowerShell",
                 "license": "MIT",
-                "last_commit": "2026-11-26T05:42:08Z",
-                "open_issues": 169,
+                "last_commit": "2026-11-28T23:57:37Z",
+                "open_issues": 170,
                 "owner": "maester365",
                 "repo": "maester",
-                "stars": 1202,
+                "stars": 1203,
                 "topics": [
                   "config-as-code",
                   "configuration-management",
@@ -439,7 +439,7 @@
                 "open_issues": 23,
                 "owner": "microsoft",
                 "repo": "EntraExporter",
-                "stars": 890,
+                "stars": 889,
                 "topics": [
                   "azuread",
                   "backup",
@@ -489,7 +489,7 @@
                 "open_issues": 3,
                 "owner": "AzureAD",
                 "repo": "AzureADAssessment",
-                "stars": 856,
+                "stars": 857,
                 "topics": [
                   "powershell"
                 ]
@@ -639,7 +639,7 @@
                 "id": 804524445,
                 "language": "PowerShell",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:08:05Z",
+                "last_commit": "2026-11-29T10:03:53Z",
                 "open_issues": 7,
                 "owner": "Cloud-Architekt",
                 "repo": "EntraOps",
@@ -876,7 +876,7 @@
                 "open_issues": 0,
                 "owner": "wunderwuzzi23",
                 "repo": "ropci",
-                "stars": 137,
+                "stars": 138,
                 "topics": [
                   "aad",
                   "azuread",
@@ -1304,10 +1304,10 @@
                 "language": "PowerShell",
                 "license": "MIT",
                 "last_commit": "2026-10-26T07:06:36Z",
-                "open_issues": 10,
+                "open_issues": 11,
                 "owner": "Cloud-Architekt",
                 "repo": "AzureAD-Attack-Defense",
-                "stars": 2589,
+                "stars": 2590,
                 "topics": [
                   "azureactivedirectory",
                   "itdr",
@@ -1329,7 +1329,7 @@
                 "id": 498037475,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T14:37:23Z",
+                "last_commit": "2026-11-29T12:44:53Z",
                 "open_issues": 0,
                 "owner": "Bert-JanP",
                 "repo": "Hunting-Queries-Detection-Rules",
@@ -1455,7 +1455,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:09:25.037Z",
+    "last_updated": "2026-11-29T17:08:35.021Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Awesome list of all things related to Microsoft Entra",
