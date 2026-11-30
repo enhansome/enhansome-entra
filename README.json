@@ -37,7 +37,7 @@
             "language": "PowerShell",
             "license": "MIT",
             "last_commit": "2026-11-27T17:15:11Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "mjendza",
             "repo": "workshop-entra-as-code-interactive",
             "stars": 26,
@@ -73,7 +73,7 @@
                 "open_issues": 267,
                 "owner": "kgretzky",
                 "repo": "evilginx2",
-                "stars": 16007,
+                "stars": 16013,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -94,7 +94,7 @@
                 "open_issues": 93,
                 "owner": "SpecterOps",
                 "repo": "BloodHound-Legacy",
-                "stars": 10641,
+                "stars": 10642,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -173,11 +173,11 @@
                 "id": 516451110,
                 "language": "PowerShell",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-27T02:21:03Z",
+                "last_commit": "2026-11-30T18:06:20Z",
                 "open_issues": 248,
                 "owner": "cisagov",
                 "repo": "ScubaGear",
-                "stars": 2816,
+                "stars": 2817,
                 "topics": [
                   "assessment-tool",
                   "cisa",
@@ -209,10 +209,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-20T13:43:26Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "dirkjanm",
                 "repo": "ROADtools",
-                "stars": 2781,
+                "stars": 2784,
                 "topics": [
                   "azure-active-directory",
                   "azuread",
@@ -238,7 +238,7 @@
                 "open_issues": 54,
                 "owner": "Microsoft365DSC",
                 "repo": "Microsoft365DSC",
-                "stars": 2478,
+                "stars": 2479,
                 "topics": [
                   "azuread",
                   "configuration-as-code",
@@ -278,7 +278,7 @@
                 "open_issues": 5,
                 "owner": "NetSPI",
                 "repo": "MicroBurst",
-                "stars": 2474,
+                "stars": 2475,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -385,11 +385,11 @@
                 "id": 719483049,
                 "language": "PowerShell",
                 "license": "MIT",
-                "last_commit": "2026-11-28T23:57:37Z",
-                "open_issues": 170,
+                "last_commit": "2026-11-30T19:34:12Z",
+                "open_issues": 175,
                 "owner": "maester365",
                 "repo": "maester",
-                "stars": 1203,
+                "stars": 1206,
                 "topics": [
                   "config-as-code",
                   "configuration-management",
@@ -418,7 +418,7 @@
                 "open_issues": 6,
                 "owner": "Semperis",
                 "repo": "EntraGoat",
-                "stars": 1034,
+                "stars": 1036,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -439,7 +439,7 @@
                 "open_issues": 23,
                 "owner": "microsoft",
                 "repo": "EntraExporter",
-                "stars": 889,
+                "stars": 890,
                 "topics": [
                   "azuread",
                   "backup",
@@ -465,7 +465,7 @@
                 "open_issues": 4,
                 "owner": "invictus-ir",
                 "repo": "Microsoft-Extractor-Suite",
-                "stars": 872,
+                "stars": 873,
                 "topics": [
                   "microsoft",
                   "microsoft365"
@@ -554,7 +554,7 @@
                 "open_issues": 0,
                 "owner": "mvelazc0",
                 "repo": "BadZure",
-                "stars": 537,
+                "stars": 538,
                 "topics": [
                   "attack-path",
                   "azure",
@@ -580,7 +580,7 @@
                 "open_issues": 0,
                 "owner": "f-bader",
                 "repo": "TokenTacticsV2",
-                "stars": 478,
+                "stars": 479,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -758,7 +758,7 @@
                 "language": "PowerShell",
                 "license": "MIT",
                 "last_commit": "2026-09-27T09:30:05Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "kayasax",
                 "repo": "EasyPIM",
                 "stars": 238,
@@ -1330,7 +1330,7 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-29T12:44:53Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "Bert-JanP",
                 "repo": "Hunting-Queries-Detection-Rules",
                 "stars": 1783,
@@ -1366,7 +1366,7 @@
                 "id": 1161690030,
                 "language": "Jupyter Notebook",
                 "license": "Unlicense",
-                "last_commit": "2026-11-24T14:54:14Z",
+                "last_commit": "2026-11-30T16:20:59Z",
                 "open_issues": 9,
                 "owner": "davidalonsod",
                 "repo": "Dalonso-Security-Repo",
@@ -1455,7 +1455,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:08:35.021Z",
+    "last_updated": "2026-11-30T21:39:06.261Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Awesome list of all things related to Microsoft Entra",
@@ -1467,7 +1467,7 @@
       "open_issues": 11,
       "owner": "merill",
       "repo": "awesome-entra",
-      "stars": 785,
+      "stars": 786,
       "topics": [
         "awesome",
         "awesome-list",
