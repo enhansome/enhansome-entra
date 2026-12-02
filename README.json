@@ -73,7 +73,7 @@
                 "open_issues": 267,
                 "owner": "kgretzky",
                 "repo": "evilginx2",
-                "stars": 16013,
+                "stars": 16020,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -94,7 +94,7 @@
                 "open_issues": 93,
                 "owner": "SpecterOps",
                 "repo": "BloodHound-Legacy",
-                "stars": 10642,
+                "stars": 10641,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:57.994Z"
@@ -115,7 +115,7 @@
                 "open_issues": 298,
                 "owner": "nccgroup",
                 "repo": "ScoutSuite",
-                "stars": 7890,
+                "stars": 7892,
                 "topics": [
                   "auditing",
                   "aws",
@@ -173,11 +173,11 @@
                 "id": 516451110,
                 "language": "PowerShell",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-30T18:06:20Z",
+                "last_commit": "2026-12-01T21:22:17Z",
                 "open_issues": 248,
                 "owner": "cisagov",
                 "repo": "ScubaGear",
-                "stars": 2817,
+                "stars": 2818,
                 "topics": [
                   "assessment-tool",
                   "cisa",
@@ -209,7 +209,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-20T13:43:26Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "dirkjanm",
                 "repo": "ROADtools",
                 "stars": 2784,
@@ -234,8 +234,8 @@
                 "id": 158580093,
                 "language": "PowerShell",
                 "license": "MIT",
-                "last_commit": "2026-11-26T23:22:37Z",
-                "open_issues": 54,
+                "last_commit": "2026-12-01T16:35:31Z",
+                "open_issues": 59,
                 "owner": "Microsoft365DSC",
                 "repo": "Microsoft365DSC",
                 "stars": 2479,
@@ -385,11 +385,11 @@
                 "id": 719483049,
                 "language": "PowerShell",
                 "license": "MIT",
-                "last_commit": "2026-11-30T19:34:12Z",
-                "open_issues": 175,
+                "last_commit": "2026-12-02T05:33:28Z",
+                "open_issues": 173,
                 "owner": "maester365",
                 "repo": "maester",
-                "stars": 1206,
+                "stars": 1207,
                 "topics": [
                   "config-as-code",
                   "configuration-management",
@@ -465,7 +465,7 @@
                 "open_issues": 4,
                 "owner": "invictus-ir",
                 "repo": "Microsoft-Extractor-Suite",
-                "stars": 873,
+                "stars": 874,
                 "topics": [
                   "microsoft",
                   "microsoft365"
@@ -733,10 +733,10 @@
                 "language": "PowerShell",
                 "license": "MIT",
                 "last_commit": "2026-11-26T01:04:24Z",
-                "open_issues": 8,
+                "open_issues": 6,
                 "owner": "merill",
                 "repo": "microsoft-info",
-                "stars": 250,
+                "stars": 251,
                 "topics": [
                   "apps",
                   "entra",
@@ -1333,7 +1333,7 @@
                 "open_issues": 1,
                 "owner": "Bert-JanP",
                 "repo": "Hunting-Queries-Detection-Rules",
-                "stars": 1783,
+                "stars": 1784,
                 "topics": [
                   "azure",
                   "blueteam",
@@ -1366,7 +1366,7 @@
                 "id": 1161690030,
                 "language": "Jupyter Notebook",
                 "license": "Unlicense",
-                "last_commit": "2026-11-30T16:20:59Z",
+                "last_commit": "2026-12-01T16:51:21Z",
                 "open_issues": 9,
                 "owner": "davidalonsod",
                 "repo": "Dalonso-Security-Repo",
@@ -1455,7 +1455,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:39:06.261Z",
+    "last_updated": "2026-12-02T06:05:24.517Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Awesome list of all things related to Microsoft Entra",
